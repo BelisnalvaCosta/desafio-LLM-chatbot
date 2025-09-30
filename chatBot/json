@@ -1,0 +1,38 @@
+{
+  "intencoes": [
+    "consultar_medicamento",
+    "consultar_preco",
+    "agendar_servico",
+    "informacoes_funcionamento",
+    "falar_atendente"
+  ],
+  "entidades": [
+    "medicamento",
+    "servico",
+    "horario",
+    "localidade",
+    "sintoma"
+  ],
+  "dialogos": [
+    {
+      "intencao": "consultar_medicamento",
+      "resposta": "Sim, temos {medicamento} disponível. Deseja saber o preço ou reservar?"
+    },
+    {
+      "intencao": "consultar_preco",
+      "resposta": "O {medicamento} custa R$ {preco}. Está disponível na unidade {localidade}. Deseja reservar?"
+    },
+    {
+      "intencao": "agendar_servico",
+      "resposta": "Agendado para {horario} na unidade {localidade}. Podemos ajudar em mais alguma coisa?"
+    },
+    {
+      "intencao": "informacoes_funcionamento",
+      "resposta": "Funcionamos de segunda a sábado, das 8h às 20h, e aos domingos das 8h às 14h na unidade {localidade}."
+    },
+    {
+      "intencao": "falar_atendente",
+      "resposta": "Encaminhando para um de nossos atendentes. Aguarde, por favor."
+    }
+  ]
+}
